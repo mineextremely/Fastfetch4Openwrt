@@ -1,0 +1,13 @@
+Package: fastfetch
+Version: 2.72.0-r1
+Depends: libc
+License: MIT
+Section: utils
+URL: https://github.com/fastfetch-cli/fastfetch
+Architecture: x86_64
+Installed-Size: 1402880
+Filename: fastfetch_2.72.0-r1_x86_64.ipk
+Size: 453178
+SHA256sum: 47f6956f9ed8b4ae9d6475b253d8936f54582d371092604b39f45ce048edcd5a
+Description:  Fastfetch is a fast neofetch-like system information tool.
+

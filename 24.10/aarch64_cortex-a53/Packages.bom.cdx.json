@@ -1,0 +1,1 @@
+{"version":1,"bomFormat":"CycloneDX","metadata":{"timestamp":"2026-11-28T07:04:26Z"},"serialNumber":"urn:uuid:5bb53aaa-84c8-4636-a11a-41351e0f22ac","components":[{"version":"2.72.0","name":"fastfetch","licenses":[{"license":{"name":"MIT"}}],"type":"application"}],"specVersion":"1.4"}
